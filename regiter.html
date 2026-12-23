@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สมัครสมาชิกทีเอชนิค</title>
+</head>
+<body>
+
+  <p><b>.th</b></p>
+  <h1>สมัครสมาชิกทีเอชนิค</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="email">ชื่อผู้ใช้งาน (อีเมล) *</label><br>
+      <input type="email" id="email" name="email" size="50" required>
+    </p>
+    <p>
+      ยังไม่มีอีเมล? สร้างบัญชีอีเมลฟรีได้ทั้งภาษาอังกฤษ @kon.in.th และภาษาไทย @คน.ไทย คลิก <a href="#">ที่นี่</a>
+    </p>
+
+    <p>
+      <label for="firstname">ชื่อ *</label>
+      <input type="text" id="firstname" name="firstname" required>
+      <label for="lastname">นามสกุล *</label>
+      <input type="text" id="lastname" name="lastname" required>
+      <label for="organization">ชื่อองค์กร</label>
+      <input type="text" id="organization" name="organization">
+    </p>
+
+    <p>
+      <label for="country">ประเทศ *</label>
+      <select id="country" name="country" required>
+        <option value="ประเทศไทย" selected>ประเทศไทย</option>
+      </select>
+      <label for="address1">ที่อยู่ *</label>
+      <input type="text" id="address1" name="address1" size="40" required>
+    </p>
+
+    <p>
+      <label for="address2">ที่อยู่ (ต่อ)</label>
+      <input type="text" id="address2" name="address2" size="40">
+    </p>
+
+    <p>
+      <label for="province">จังหวัด *</label>
+      <select id="province" name="province" required>
+        <option value="" disabled selected>กรุณาเลือกจังหวัด</option>
+        <option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option>
+        <option value="กำแพงเพชร">กำแพงเพชร</option>
+        <option value="ชัยนาท">ชัยนาท</option>
+        <option value="นครนายก">นครนายก</option>
+        <option value="นครปฐม">นครปฐม</option>
+        <option value="นครสวรรค์">นครสวรรค์</option>
+        <option value="นนทบุรี">นนทบุรี</option>
+        <option value="ปทุมธานี">ปทุมธานี</option>
+        <option value="พระนครศรีอยุธยา">พระนครศรีอยุธยา</option>
+        <option value="พิจิตร">พิจิตร</option>
+        <option value="พิษณุโลก">พิษณุโลก</option>
+        <option value="เพชรบูรณ์">เพชรบูรณ์</option>
+        <option value="ลพบุรี">ลพบุรี</option>
+        <option value="สมุทรปราการ">สมุทรปราการ</option>
+        <option value="สมุทรสงคราม">สมุทรสงคราม</option>
+        <option value="สมุทรสาคร">สมุทรสาคร</option>
+        <option value="สระบุรี">สระบุรี</option>
+        <option value="สิงห์บุรี">สิงห์บุรี</option>
+        <option value="สุโขทัย">สุโขทัย</option>
+        <option value="สุพรรณบุรี">สุพรรณบุรี</option>
+        <option value="อ่างทอง">อ่างทอง</option>
+        <option value="อุทัยธานี">อุทัยธานี</option>
+      </select>
+
+      <label for="district">อำเภอ *</label>
+      <select id="district" name="district" required>
+        <option value="" disabled selected>กรุณาเลือกเขต / อำเภอ</option>
+        <option value="พระนคร">พระนคร</option>
+        <option value="ดุสิต">ดุสิต</option>
+        <option value="เมืองนนทบุรี">เมืองนนทบุรี</option>
+        <option value="ปากเกร็ด">ปากเกร็ด</option>
+        <option value="คลองหลวง">คลองหลวง</option>
+        <option value="ธัญบุรี">ธัญบุรี</option>
+        <option value="เมืองสมุทรปราการ">เมืองสมุทรปราการ</option>
+        <option value="เมืองนครปฐม">เมืองนครปฐม</option>
+        <option value="เมืองสมุทรสาคร">เมืองสมุทรสาคร</option>
+        <option value="พระนครศรีอยุธยา">พระนครศรีอยุธยา</option>
+      </select>
+
+      <label for="zipcode">รหัสไปรษณีย์ *</label>
+      <input type="text" id="zipcode" name="zipcode" maxlength="5" size="10" required>
+    </p>
+
+    <p>
+      <label for="phone">โทรศัพท์ *</label>
+      <input type="tel" id="phone" name="phone" required>
+      <label for="fax">โทรสาร</label>
+      <input type="tel" id="fax" name="fax">
+    </p>
+
+    <p>
+      <input type="checkbox" id="not-robot" name="not-robot" required>
+      <label for="not-robot">ฉันไม่ใช่โปรแกรมอัตโนมัติ reCAPTCHA</label>
+    </p>
+
+    <p>
+      <button type="submit">ยืนยัน</button>
+    </p>
+  </form>
+
+</body>
+</html>
